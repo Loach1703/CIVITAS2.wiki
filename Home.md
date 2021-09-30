@@ -1,1 +1,1 @@
-Welcome to the CIVITAS2 wiki!
+欢迎来到 CIVITAS2 wiki!
